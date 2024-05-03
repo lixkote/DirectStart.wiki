@@ -20,7 +20,7 @@ Here are the options explained:
 
     Theme=hillel
 
-X![image](https://github.com/Lixkote/DirectStart/assets/95425619/95424f1f-79b3-425b-b2be-7009af9ff8e0)
+![image](https://github.com/Lixkote/DirectStart/assets/95425619/95424f1f-79b3-425b-b2be-7009af9ff8e0)
 
 
 More themes will be coming in next updates.
@@ -38,4 +38,6 @@ This decides if the profile picture should be rounded or square
  **3. ForceFillStartButton**
 
 This forces the filling of the start button on the taskbar on builds other than 6.3.9600 and 6.2.9200
+
+
 ![image](https://github.com/Lixkote/DirectStart/assets/95425619/32e4f350-fae1-486b-bfe5-ac36d88b75d0)
