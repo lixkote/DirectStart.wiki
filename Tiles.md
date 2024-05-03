@@ -15,7 +15,7 @@ To edit this file, i recommend using Notepad++
  
 
 **1. Path**
-	Path is the local path to the .lnk (shortcut file) that the user wants to display on the tile.
+	is the local path to the .lnk (shortcut file) that the user wants to display on the tile.
 
 Example:
 	
@@ -39,7 +39,7 @@ In the future, this will contain the PackageID of the pinned metro app.
  If the value here is not specified, the "Normal" size will be used
 
 **4. Color**
-"Color" is the color of the pinned tile.
+its the color of the pinned tile.
 For now, it can be choosen from the following values:
 
             Blue
